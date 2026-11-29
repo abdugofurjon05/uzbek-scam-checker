@@ -1,0 +1,8 @@
+# Secrets and user data: never commit these
+.env
+feedback/
+
+# Generated files
+.venv/
+__pycache__/
+models/

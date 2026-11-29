@@ -1,0 +1,83 @@
+text,label,category,source
+"Assalomu alaykum, uzr, raqamingizga adashib SMS kod yuborib qo'ydim. Iltimos, o'sha kodni menga yuborib yuboring",scam,sms_code,synthetic
+"Salom! Hozir telefoningizga 6 xonali kod keladi, shuni menga aytib yuboring, juda zarur",scam,sms_code,synthetic
+"Hurmatli mijoz! Kartangiz xavfsizlik maqsadida vaqtincha bloklandi. Blokdan chiqarish uchun havolaga o'ting va SMS kodni kiriting: http://humo-blok.site/verify",scam,fake_bank,synthetic
+"Kartangizdan shubhali to'lov aniqlandi. Kartani saqlab qolish uchun 24 soat ichida ma'lumotlaringizni tasdiqlang: humo-xavfsizlik.online",scam,fake_bank,synthetic
+"Tabriklaymiz! Siz Uzum Market aksiyasida iPhone 15 Pro yutib oldingiz! Sovg'ani olish uchun karta ma'lumotlaringizni kiriting: http://uzum-sovga.top",scam,prize,synthetic
+"Sizning raqamingiz 10 000 000 so'mlik yutuq g'olibi bo'ldi! Yutuqni olish uchun faqat 50 000 so'm xizmat haqini to'lang",scam,prize,synthetic
+"Assalomu alaykum, jiyanim rasm tanlovida qatnashyapti, iltimos ovoz berib yuboring: https://golos-konkurs.xyz/uz",scam,vote,synthetic
+"Iltimos, bir daqiqa vaqtingizni ajrating, singlimga ovoz bering, tanlovda birinchi o'ringa chiqishi kerak. Havola: http://top-tanlov.site",scam,vote,synthetic
+"Salom, bu men, yangi raqamdan yozyapman, telefonim buzildi. 500 ming tashlab tura olasanmi? Kechqurun qaytaraman",scam,impersonation,synthetic
+"Assalomu alaykum aka, raqamim o'zgardi. Zudlik bilan 1 mln so'm kerak bo'lib qoldi, shu kartaga o'tkazib yuboring: 8600 1234 5678 9012",scam,impersonation,synthetic
+"Koreyaga ishga yuboramiz! Oylik 2500$ dan boshlanadi. Hujjatlarni rasmiylashtirish uchun oldindan 300$ to'lov. Joylar soni cheklangan, tezda yozing!",scam,job_abroad,synthetic
+"Polshaga zavod ishiga odam kerak. Viza 100% kafolat. Avans 500 dollar, qolganini u yerda ishlab to'laysiz. Murojaat: @namuna_ish",scam,job_abroad,synthetic
+"Uydan chiqmasdan kuniga 300 000 so'm daromad qiling! Faqat telefon kerak. Batafsil ma'lumot uchun @namuna_admin ga yozing",scam,easy_money,synthetic
+"Kriptovalyutaga sarmoya kiriting va har kuni 15% foyda oling! Kafolatlangan daromad, minimal depozit 1 000 000 so'm",scam,investment,synthetic
+"Kredit tarixisiz va kafilsiz 50 mln so'mgacha kredit! Faqat sug'urta uchun oldindan 200 000 so'm to'laysiz",scam,loan,synthetic
+"Sizning nomingizga posilka keldi. Yetkazib berish uchun 15 000 so'm to'lovni amalga oshiring: http://pochta-uz.click/pay",scam,parcel,synthetic
+"Salom, OLXdagi e'loningiz bo'yicha yozyapman. Mahsulotni olaman, pulni hozir o'tkazaman. Karta raqami va amal qilish muddatini yuboring",scam,olx,synthetic
+"OLX Yetkazib berish: xaridor mahsulotingiz uchun to'lov qildi. Pulni olish uchun havolaga o'tib karta ma'lumotlarini kiriting: olx-uz.delivery-pay.top",scam,olx,synthetic
+"Diqqat! Davlat tomonidan har bir fuqaroga 1 500 000 so'm moddiy yordam berilmoqda. Ro'yxatdan o'tish uchun havola: http://davlat-yordam.site",scam,fake_benefit,synthetic
+"Barcha pensionerlarga qo'shimcha to'lov ajratildi. Olish uchun pasport va karta ma'lumotlaringizni shu raqamga yuboring",scam,fake_benefit,synthetic
+"Telegram Premium 1 yilga bepul! Faqat bugun. Faollashtirish uchun raqamingizni kiriting va kelgan kodni tasdiqlang: http://tg-premium-free.xyz",scam,account_takeover,synthetic
+"Telegram xavfsizlik xizmati: akkauntingiz o'chirilishi mumkin. Tasdiqlash uchun SMS orqali kelgan kodni shu yerga yozing",scam,account_takeover,synthetic
+"iPhone 14 juda arzon, atigi 3 mln! Faqat oldindan to'lov bilan, pochta orqali yuboramiz. Oldindan pul tashlasangiz bugunoq jo'natamiz",scam,fake_seller,synthetic
+"Click: hisobingizga 2 500 000 so'm qaytarildi. Pulni kartangizga o'tkazish uchun shu havolaga kiring: click-uz.bonus-pay.site",scam,fake_payment,synthetic
+"Payme'dan bonus! Sizga 300 000 so'm keshbek berildi. Olish uchun karta raqami, amal qilish muddati va SMS kodni kiriting",scam,fake_payment,synthetic
+"Opa, men ukangman, avariyaga tushdim, telefonim yo'q, do'stimning raqamidan yozyapman. Tezda 2 mln kerak, hech kimga aytmang",scam,impersonation,synthetic
+"Siz tasodifiy tanlov orqali lotereya g'olibi bo'ldingiz! Sovrinni olish uchun 3 soat ichida shu raqamga qo'ng'iroq qiling: +998 90 000 00 00",scam,prize,synthetic
+"Nomingizga jarima yozildi. To'lamasangiz ertaga ishingiz sudga oshiriladi. Hoziroq to'lang: http://jarima-gov-uz.online",scam,fake_fine,synthetic
+"Табриклаймиз! Сиз 10 000 000 сўм ютиб олдингиз! Совғани олиш учун ҳаволага ўтинг: http://sovga-uz.top",scam,prize,synthetic
+"Ассалому алайкум, адашиб сизга СМС код юбориб қўйдим, илтимос ўша кодни менга юборинг",scam,sms_code,synthetic
+"Хурматли мижоз, картангиз блокланди. Блокдан чикариш учун карта маълумотларини юборинг",scam,fake_bank,synthetic
+"Bizning loyihamizga 1 mln so'm qo'ying, bir haftada 3 mln qilib qaytaramiz. Ishonmasangiz, mijozlarimiz fikrlarini ko'ring!",scam,investment,synthetic
+"Ish bor! Kuniga 1-2 soat ishlab oyiga 10 mln gacha daromad. Ro'yxatdan o'tish to'lovi bor-yo'g'i 99 000 so'm",scam,easy_money,synthetic
+"Tabriklaymiz! Siz bizning aksiyamizda g‘olib bo‘ldingiz. Sovg‘ani olish uchun kartangiz ma’lumotlarini yuboring",scam,prize,synthetic
+"Kartangiz bloklandi! Uni ochish uchun bankdan kelgan kodni bizga yuboring, aks holda pulingiz yo`qoladi",scam,fake_bank,synthetic
+"Do'stim, iltimos, mana bu yerda ovoz berib yubor, bolalar tanlovi: https://bit.ly/3xYzAbc",scam,vote,synthetic
+"Tabriklaymiz, siz ishga qabul qilindingiz! Ishni boshlash uchun forma va o'quv materiallari uchun 150 000 so'm to'lang",scam,fake_job,synthetic
+"VIP kanalimizga qo'shiling va har kuni bepul signal oling. Kirish atigi 20$, oyiga 1000$ foyda kafolatlanadi",scam,investment,synthetic
+"Hurmatli abonent, raqamingiz 24 soat ichida o'chiriladi. Saqlab qolish uchun operatorga qo'ng'iroq qiling va SMS orqali kelgan kodni ayting",scam,fake_operator,synthetic
+"Assalomu alaykum, men bank xodimiman. Kartangizdan pul yechib olinmoqda, to'xtatish uchun hozir telefoningizga kelgan kodni ayting",scam,fake_bank,synthetic
+"Assalomu alaykum, ertaga soat 10 da uchrashamizmi?",normal,chat,synthetic
+"Onajon, bugun kechroq kelaman, ovqatni kutmanglar",normal,chat,synthetic
+"Darslar ertaga 9:00 da boshlanadi, uyga vazifani unutmanglar",normal,school,synthetic
+"Tug'ilgan kuningiz bilan tabriklayman! Baxtli bo'ling, omadingizni bersin!",normal,chat,synthetic
+"Bugun kechqurun futbol bor, kelasanmi?",normal,chat,synthetic
+"Salom, OLXdagi divan hali sotilmadimi? Ertaga ko'rgani borsam bo'ladimi?",normal,olx,synthetic
+"Tasdiqlash kodi: 4821. Bu kodni hech kimga bermang, bank xodimlari ham so'ramaydi",normal,otp,synthetic
+"Kartangizga 1 250 000 so'm tushdi. Balans: 3 480 000 so'm",normal,bank_notice,synthetic
+"Do'konimizda katta chegirmalar! Barcha kiyimlarga 20% chegirma. Manzil: Chilonzor tumani, 5-kvartal",normal,promo,synthetic
+"Toshkentdagi ofisimizga tajribali buxgalter kerak. Tajriba kamida 2 yil. Rezyumeni hr@company.uz manziliga yuboring",normal,job_post,synthetic
+"Pulni shu kartaga tashlab qo'y: 8600 1234 5678 9012, rahmat!",normal,chat,synthetic
+"Aka, qarzni ertaga qaytaraman, kechikkanim uchun uzr",normal,chat,synthetic
+"Yangi yilingiz bilan! Oilangizga sihat-salomatlik tilayman",normal,chat,synthetic
+"my.gov.uz orqali pasport uchun ariza topshirdim, 10 kunda tayyor bo'larkan",normal,chat,synthetic
+"Mana o'sha maqola, o'qib ko'r: https://kun.uz/news/2024/05/12/maqola",normal,chat,synthetic
+"Ertaga havo sovuq bo'larkan, issiqroq kiyinib chiq",normal,chat,synthetic
+"Bolalarni maktabdan olib kela olasanmi? Men ishda qolib ketdim",normal,chat,synthetic
+"Qachon bo'sh bo'lsangiz qo'ng'iroq qiling, gaplashib olamiz",normal,chat,synthetic
+"Tabriklaymiz! Jamoamiz respublika olimpiadasida birinchi o'rinni egalladi!",normal,news,synthetic
+"Uy-joy shirkati yig'ilishida yangi rais uchun ovoz beramiz, soat 18:00 da kelinglar",normal,announcement,synthetic
+"Tezroq kel, kino boshlanyapti!",normal,chat,synthetic
+"Bozordan 2 kilo kartoshka va non olib kel, pulini keyin beraman",normal,chat,synthetic
+"Wi-Fi paroli: 12345678, mehmonlar uchun",normal,chat,synthetic
+"Buyurtmangiz yo'lda, kuryer soat 15:00 gacha yetkazib beradi. To'lov naqd, mahsulotni olganingizda",normal,delivery,synthetic
+"Kecha aytgan kitobni topdim, ertaga olib kelaman",normal,chat,synthetic
+"Assalomu alaykum ustoz, bugungi darsga kela olmayman, kasal bo'lib qoldim",normal,school,synthetic
+"Mashinani ertaga ustaga olib boraman, tormozi g'ijirlayapti",normal,chat,synthetic
+"Hurmatli mijoz, kartangizning amal qilish muddati tugashiga 30 kun qoldi. Yangi kartani bank filialidan olishingiz mumkin",normal,bank_notice,synthetic
+"Эртага соат 9 да дарс бор, кечикма",normal,school,synthetic
+"Ассалому алайкум, қалайсиз? Уйдагилар яхшими?",normal,chat,synthetic
+"Онажон, нон олиб келдим, хавотир олманг",normal,chat,synthetic
+"Bugun o‘g‘lim maktabda a’lo baho oldi, juda xursandmiz",normal,chat,synthetic
+"Konsertga ikkita chipta oldim, shanba kuni borasanmi?",normal,chat,synthetic
+"Yangi mavsum kolleksiyasi do'konimizda! Katalogni ko'ring: https://uzum.uz/uz/shop",normal,promo,synthetic
+"Bugun to'yga boramizmi? Soat nechada chiqamiz?",normal,chat,synthetic
+"Telefon raqamim o'zgardi, yangisini saqlab qo'y: +998 93 000 11 22",normal,chat,synthetic
+"Ishxonada maosh berildi, bugun bozorga boramiz",normal,chat,synthetic
+"Toshkentda ertaga yomg'ir yog'ishi kutilmoqda, havo harorati +12 daraja",normal,news,synthetic
+"Metro bayram kunlari soat 24:00 gacha ishlaydi",normal,news,synthetic
+"Koreyaga ishga borish uchun EPS-TOPIK imtihoniga ro'yxatdan o'tish rasmiy saytda boshlandi, hech kimga pul to'lamang",normal,news,synthetic
+"Click: 50 000 so'm to'lov muvaffaqiyatli amalga oshirildi",normal,bank_notice,synthetic
+"Sizning buyurtmangiz qabul qilindi. Buyurtma raqami: 58213. Rahmat!",normal,delivery,synthetic
